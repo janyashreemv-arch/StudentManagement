@@ -1,0 +1,5 @@
+Student Management Details
+ 
+name:reva
+usn :123455
+dept:cse
